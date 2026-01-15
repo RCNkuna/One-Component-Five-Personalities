@@ -1,0 +1,36 @@
+# One Component, Five Personalities
+
+A design systems experiment showing how a single UI component can express radically different identities without changing its structure.
+
+## Why this matters
+
+Real products reuse components across brands, themes, and contexts.
+
+This project demonstrates:
+- Separation of structure and style
+- CSS variables as design tokens
+- Maintainable theming
+- Intentional visual decision-making
+
+## Constraints
+
+- One HTML structure
+- No duplicated markup
+- All variation driven by CSS
+
+## Personalities
+
+- Corporate — safe, predictable
+- Brutalist — loud, uncomfortable
+- Playful — friendly, expressive
+- Minimal — calm, restrained
+- Editorial — dramatic, serious
+
+## Takeaway
+
+Consistency in structure enables diversity in expression.
+
+## Tech
+- HTML
+- CSS variables
+- Minimal JavaScript

@@ -1,0 +1,81 @@
+:root {
+  --bg: #f8fafc;
+  --card-bg: white;
+  --text: #1f2933;
+  --accent: #2563eb;
+  --radius: 12px;
+  --shadow: 0 20px 40px rgba(0,0,0,0.1);
+  --font: system-ui, sans-serif;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font);
+  margin: 0;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+}
+
+.card {
+  background: var(--card-bg);
+  padding: 2rem;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  max-width: 320px;
+  text-align: center;
+}
+
+.cta {
+  margin-top: 1rem;
+  padding: 0.75rem 1.5rem;
+  border-radius: inherit;
+  border: none;
+  background: var(--accent);
+  color: white;
+  font-weight: 600;
+}
+
+body.corporate {
+  --bg: #eef2f7;
+  --accent: #1e40af;
+  --radius: 6px;
+}
+
+body.brutalist {
+  --bg: #fff;
+  --card-bg: #fffb00;
+  --text: #000;
+  --accent: #ff0000;
+  --radius: 0;
+  --shadow: none;
+  --font: "Arial Black", sans-serif;
+}
+
+body.playful {
+  --bg: #fff7ed;
+  --card-bg: #ffedd5;
+  --accent: #fb7185;
+  --radius: 24px;
+  --font: "Comic Sans MS", system-ui;
+}
+
+body.minimal {
+  --bg: #ffffff;
+  --card-bg: #ffffff;
+  --text: #020617;
+  --accent: #020617;
+  --radius: 0;
+  --shadow: none;
+  --font: "Inter", system-ui;
+}
+
+body.editorial {
+  --bg: #0f172a;
+  --card-bg: #020617;
+  --text: #e5e7eb;
+  --accent: #38bdf8;
+  --radius: 8px;
+  --shadow: 0 40px 80px rgba(0,0,0,0.6);
+}
